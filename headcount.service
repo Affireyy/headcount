@@ -1,0 +1,12 @@
+[Unit]
+Description=Headcount
+After=network.target
+
+[Service]
+WorkingDirectory=/opt/headcount
+ExecStart=/usr/bin/python3 /opt/headcount/app.py
+User=root
+Restart=on-failure
+
+[Install]
+WantedBy=multi-user.target

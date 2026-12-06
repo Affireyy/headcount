@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Headcount</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1 id="host">Headcount</h1>
+    <div class="meta" id="meta">Loading...</div>
+  </header>
+  <div class="note" id="note"></div>
+  <div class="scroll">
+    <table>
+      <thead>
+        <tr>
+          <th>Title</th>
+          <th class="num">Port</th>
+          <th>URL</th>
+          <th>Python file</th>
+          <th class="num">Memory</th>
+          <th class="num" title="100% equals one full core">CPU</th>
+          <th class="num">Uptime</th>
+          <th>User</th>
+          <th>Started by</th>
+          <th>Service file</th>
+        </tr>
+      </thead>
+      <tbody id="rows"></tbody>
+    </table>
+  </div>
+</div>
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
