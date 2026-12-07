@@ -21,7 +21,7 @@ import time
 import urllib.request
 
 import psutil
-from flask import Flask, jsonify, render_template
+from flask import Flask, jsonify, redirect, render_template, url_for
 
 PORT = int(os.environ.get("DASH_PORT", "5050"))
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -332,6 +332,11 @@ def api_sites():
         "root": os.geteuid() == 0,
         "sites": collect(),
     })
+
+
+@app.route("/favicon.ico")
+def favicon():
+    return redirect(url_for("static", filename="favicon-32.png"), code=301)
 
 
 @app.route("/")

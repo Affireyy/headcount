@@ -16,6 +16,8 @@ body {
 .wrap { max-width: 1400px; margin: 0 auto; }
 header { display: flex; justify-content: space-between; align-items: baseline;
          flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
+.brand { display: flex; align-items: center; gap: 10px; }
+.brand img { display: block; }
 h1 { font-size: 18px; font-weight: 600; margin: 0; }
 .meta { color: var(--muted); font-size: 13px; }
 .note { background: var(--panel); border: 1px solid var(--line); padding: 8px 12px;

@@ -1,4 +1,6 @@
-# Headcount
+<p align="center"><img src="static/logo.svg" alt="Headcount" width="96" height="96"></p>
+
+<h1 align="center">Headcount</h1>
 
 A small web dashboard that lists every Python web app (Flask or otherwise) running on the machine it is hosted on. Built for low-power boards like a Raspberry Pi, with no database and only two dependencies.
 
@@ -87,6 +89,9 @@ headcount/
     index.html         Page structure
   static/
     style.css          Styles, with light and dark themes
+    logo.svg           Logo, used in the page header, favicon and README
+    favicon-32.png     Favicon fallback
+    apple-touch-icon.png  Home screen icon for phones and tablets
     script.js          Fetches /api/sites and draws the table
 ```
 
